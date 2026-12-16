@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+Disallow: /_worker.js
+
+Sitemap: https://interstellar.net.cn/sitemap.xml
